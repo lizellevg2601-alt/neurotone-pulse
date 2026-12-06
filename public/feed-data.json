@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "feed-hearing-health-matters-qob9hs",
+      "type": "article",
+      "title": "Orka O1 Pro Hearing Aid Wins Best Technology Design at 2026 Wallpaper* China Design Awards",
+      "source": "Hearing Health Matters",
+      "sourceUrl": "https://hearinghealthmatters.org/hearing-technologies/2026/orka-china-design/",
+      "author": "HHTM",
+      "publishedAt": "2026-12-05T15:50:55.000Z",
+      "readTime": 1,
+      "summary": "SUZHOU, CHINA — Hearing technology company Orka has announced that its O1 Pro hearing aid has received the Best Technology Design award at the 2026 Wallpaper* China Design Awards. The device incorporates active noise cancellation technology developed by Bose alongside hearing aid sound processing to address common listening challenges. The awards ceremony, held on November 25 at the Suzhou Museum ...\nThe post Orka O1 Pro Hearing Aid Wins Best Technology Design at 2026 Wallpaper* China Design Awards appeared first on Hearing Health & Technology Matters.",
+      "imageUrl": "https://picsum.photos/seed/qob9hs/600/400",
+      "tags": [
+        "Hearing Technologies"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Relevant to your core patient population and treatment pathways.",
+        "Tech and AI trends shaping how hearing care is delivered and sold — relevant for positioning your solution."
+      ],
+      "saved": false
+    },
+    {
       "id": "feed-hearing-review-874vre",
       "type": "article",
       "title": "Orka O1 Pro Hearing Aid Takes Best Technology Design at 2026 Wallpaper* China Design Awards",
@@ -557,27 +578,6 @@
       "saved": false
     },
     {
-      "id": "feed-hearing-health-matters-nx0a0l",
-      "type": "article",
-      "title": "Ozlo Raises $22 Million to Expand Sleep Technology and Advance Tinnitus Applications",
-      "source": "Hearing Health Matters",
-      "sourceUrl": "https://hearinghealthmatters.org/hearing-technologies/2026/tinnitus-ozlo-funding/",
-      "author": "HHTM",
-      "publishedAt": "2026-11-29T21:43:03.000Z",
-      "readTime": 1,
-      "summary": "BOSTON, MASSACHUSETTS — Ozlo, the sleep technology company established by former Bose engineers, has announced $22 million in Series B funding led by Modi Ventures. The investment will support the company’s expansion beyond its consumer sleep products into broader areas of nighttime health, including the development of technology specifically intended for individuals with tinnitus. Of particular relevance to the hearing ...\nThe post Ozlo Raises $22 Million to Expand Sleep Technology and Advance Tinnitus Applications appeared first on Hearing Health & Technology Matters.",
-      "imageUrl": "https://picsum.photos/seed/nx0a0l/600/400",
-      "tags": [
-        "Hearing Technologies"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Directly relevant to brain-based tinnitus therapy approaches your patients ask about.",
-        "Tech and AI trends shaping how hearing care is delivered and sold — relevant for positioning your solution."
-      ],
-      "saved": false
-    },
-    {
       "id": "feed-hearing-review-qagg04",
       "type": "article",
       "title": "Civil Rights Group Sues Three Telehealth Providers Over Deaf and Hard of Hearing Access",
@@ -1093,5 +1093,5 @@
       "saved": false
     }
   ],
-  "fetchedAt": "2026-12-05T15:27:43.847Z"
+  "fetchedAt": "2026-12-06T15:30:11.567Z"
 }
