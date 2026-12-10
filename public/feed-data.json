@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "feed-audiology-online-qt8onq",
+      "type": "article",
+      "title": "Starkey CTO Dr. Achin Bhowmik Elected Fellow of the National Academy of Inventors, One of the Highest Honors in Innovation",
+      "source": "Audiology Online",
+      "sourceUrl": "https://www.audiologyonline.com/releases/29910-starkey-cto-dr-achin-bhowmik",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "readTime": 1,
+      "summary": "Prestigious distinction recognizes a pioneering career in artificial intelligence, sensory augmentation, and transformative technologies advancing human health and communication",
+      "imageUrl": "https://assets-atlas-production.continued.com/ao-assets/content/c29900/c29910/image12-10-26at11-55am.png",
+      "tags": [],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Trending topic in hearing care — stay informed on latest developments."
+      ],
+      "saved": false
+    },
+    {
       "id": "feed-hearing-review-psi11b",
       "type": "article",
       "title": "MAAIA Should Be Judged by Triage, Not Turf",
@@ -170,6 +187,27 @@
       "whyItMatters": [
         "Aligns with your focus on auditory-cognitive training and speech-in-noise outcomes.",
         "Key evidence for the hearing-dementia prevention link — a growing patient motivator."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-health-matters-ikunce",
+      "type": "article",
+      "title": "A Brain-Based Approach to Tinnitus (Part 3): Navigating Misinformation",
+      "source": "Hearing Health Matters",
+      "sourceUrl": "https://hearinghealthmatters.org/thisweek/2026/navigating-tinnitus-misinformation/",
+      "author": "HHTM",
+      "publishedAt": "2026-12-09T04:04:41.000Z",
+      "readTime": 1,
+      "summary": "In Part 3 of this series on tinnitus and the brain, Dr. Jennifer Gans joins Shari Eberts to explore how to separate credible information from misleading claims. From social media videos and wellness websites to products promising quick or permanent relief, the conversation examines why tinnitus is particularly vulnerable to misinformation and how individuals can better evaluate the information they ...\nThe post A Brain-Based Approach to Tinnitus (Part 3): Navigating Misinformation appeared first on Hearing Health & Technology Matters.",
+      "imageUrl": "https://picsum.photos/seed/ikunce/600/400",
+      "tags": [
+        "This Week in Hearing"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Directly relevant to brain-based tinnitus therapy approaches your patients ask about.",
+        "Directly applicable to your sales strategy and opportunity closure process."
       ],
       "saved": false
     },
@@ -464,27 +502,6 @@
       "saved": false
     },
     {
-      "id": "feed-hearing-health-matters-z8ut06",
-      "type": "article",
-      "title": "Sound Hub Denmark Reports 52% Growth in Accelerator Applications",
-      "source": "Hearing Health Matters",
-      "sourceUrl": "https://hearinghealthmatters.org/hearing-technologies/2026/sound-hub-denmark-growth/",
-      "author": "HHTM",
-      "publishedAt": "2026-12-04T15:36:40.000Z",
-      "readTime": 1,
-      "summary": "STRUER, DENMARK — Sound Hub Denmark has received a record 122 applications from 34 countries for its 2027 SoundTech Accelerator program, representing a 52% increase over the previous year. The latest applicant pool reflects a growing interest in sound and acoustic technologies across industries, extending well beyond traditional music and audio applications. Approximately half of this year’s applicants are developing ...\nThe post Sound Hub Denmark Reports 52% Growth in Accelerator Applications appeared first on Hearing Health & Technology Matters.",
-      "imageUrl": "https://picsum.photos/seed/z8ut06/600/400",
-      "tags": [
-        "Hearing Technologies"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Directly applicable to your sales strategy and opportunity closure process.",
-        "Tactical insight for growing patient pipeline and conversion rates."
-      ],
-      "saved": false
-    },
-    {
       "id": "feed-hearing-review-mbcag0",
       "type": "article",
       "title": "Samsung Launches Casting Search for Galaxy Buds Hearing Support Users",
@@ -661,27 +678,6 @@
       "saved": false
     },
     {
-      "id": "feed-hearing-tracker-m3he00",
-      "type": "article",
-      "title": "Amplifon Completes GN Hearing Acquisition, Creating Globally Integrated Hearing Aid Retailer-Manufacturer",
-      "source": "Hearing Tracker",
-      "sourceUrl": "https://www.hearingtracker.com/news/amplifon-completes-gn-hearing-acquisition-creating-globally-integrated-hearing-aid-retailer-manufacturer",
-      "author": "Karl Strom",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "readTime": 1,
-      "summary": "Amplifon completes its acquisition of GN Hearing, bringing Miracle-Ear, ReSound, and Beltone under one owner. Here’s what it means for audiologists and patients.",
-      "imageUrl": "https://picsum.photos/seed/m3he00/600/400",
-      "tags": [
-        "News"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Directly relevant to brain-based tinnitus therapy approaches your patients ask about.",
-        "Relevant to your core patient population and treatment pathways."
-      ],
-      "saved": false
-    },
-    {
       "id": "feed-hearing-tracker-digas",
       "type": "article",
       "title": "Lenire Summit Sets Out Next Phase of Tinnitus Care—and Practice Growth",
@@ -699,6 +695,27 @@
       "whyItMatters": [
         "Directly relevant to brain-based tinnitus therapy approaches your patients ask about.",
         "Practice management insights to help grow your hearing care business."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-tracker-m3he00",
+      "type": "article",
+      "title": "Amplifon Completes GN Hearing Acquisition, Creating Globally Integrated Hearing Aid Retailer-Manufacturer",
+      "source": "Hearing Tracker",
+      "sourceUrl": "https://www.hearingtracker.com/news/amplifon-completes-gn-hearing-acquisition-creating-globally-integrated-hearing-aid-retailer-manufacturer",
+      "author": "Karl Strom",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "readTime": 1,
+      "summary": "Amplifon completes its acquisition of GN Hearing, bringing Miracle-Ear, ReSound, and Beltone under one owner. Here’s what it means for audiologists and patients.",
+      "imageUrl": "https://picsum.photos/seed/m3he00/600/400",
+      "tags": [
+        "News"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Directly relevant to brain-based tinnitus therapy approaches your patients ask about.",
+        "Relevant to your core patient population and treatment pathways."
       ],
       "saved": false
     },
@@ -949,23 +966,6 @@
       "saved": false
     },
     {
-      "id": "feed-audiology-online-ex619x",
-      "type": "article",
-      "title": "Ten Years of Big Ideas: MED-EL Launches Special Anniversary Edition of IDEASforEARS",
-      "source": "Audiology Online",
-      "sourceUrl": "https://www.audiologyonline.com/releases/29887-ten-years-big-ideas-med",
-      "publishedAt": "2026-11-11T05:00:00.000Z",
-      "readTime": 1,
-      "summary": "Celebrating 10 years of inspiring young inventors around the worldSpecial anniversary experiences for past and present IDEASforEARS participantsA Golden Ticket Challenge with an extraordinary reward to be revealed November 11, 2026 – (Durham, N",
-      "imageUrl": "https://picsum.photos/seed/ex619x/600/400",
-      "tags": [],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Trending topic in hearing care — stay informed on latest developments."
-      ],
-      "saved": false
-    },
-    {
       "id": "feed-phonak-blog-87d6y",
       "type": "article",
       "title": "What if professional development included more time to practice?",
@@ -1091,5 +1091,5 @@
       "saved": false
     }
   ],
-  "fetchedAt": "2026-12-09T20:28:00.177Z"
+  "fetchedAt": "2026-12-10T22:18:29.615Z"
 }
