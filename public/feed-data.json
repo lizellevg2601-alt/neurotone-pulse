@@ -1,6 +1,119 @@
 {
   "items": [
     {
+      "id": "feed-hearing-loss-org-hl6atn",
+      "type": "article",
+      "title": "How to Help Your Child Enjoy the Holidays with Hearing Loss",
+      "source": "Hearing Loss Association",
+      "sourceUrl": "https://www.hearingloss.org/help-your-child-enjoy-holidays-with-hearing-loss/",
+      "author": "Carly Alicea and Kristin Bergholtz",
+      "publishedAt": "2026-12-11T20:35:50.000Z",
+      "readTime": 1,
+      "summary": "Two experts share how to help your child with hearing loss feel more included, confident, and connected at holiday celebrations.\nThe post How to Help Your Child Enjoy the Holidays with Hearing Loss first appeared on Hearing Loss Association of America.",
+      "imageUrl": "https://picsum.photos/seed/hl6atn/600/400",
+      "tags": [
+        "Hear This! Blog",
+        "Living Well"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Relevant to your core patient population and treatment pathways.",
+        "Tech and AI trends shaping how hearing care is delivered and sold — relevant for positioning your solution."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-review-cc9tbo",
+      "type": "article",
+      "title": "Next-Generation AAV Vector Delivers Hearing Gains in DFNB9 Gene Therapy Trial",
+      "source": "The Hearing Review",
+      "sourceUrl": "https://hearingreview.com/inside-hearing/research/next-generation-aav-vector-delivers-hearing-gains-in-dfnb9-gene-therapy-trial",
+      "author": "HR Edit Staff",
+      "publishedAt": "2026-12-11T19:46:24.000Z",
+      "readTime": 1,
+      "summary": "A new clinical trial published in *Nature Medicine* demonstrates that an inner hair cell-targeted AAV gene therapy successfully restored auditory function in eight participants with DFNB9 congenital deafness, utilizing a low-volume delivery strategy with a favorable safety profile over a 26-week follow-up.",
+      "imageUrl": "https://picsum.photos/seed/cc9tbo/600/400",
+      "tags": [
+        "Research",
+        "Sensorineural",
+        "cochlear implant",
+        "congenital deafness",
+        "gene mutations",
+        "gene therapy"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Aligns with your focus on auditory-cognitive training and speech-in-noise outcomes.",
+        "Practice management insights to help grow your hearing care business."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-review-724g7u",
+      "type": "article",
+      "title": "Starkey CTO Dr Achin Bhowmik Elected Fellow of the National Academy of Inventors",
+      "source": "The Hearing Review",
+      "sourceUrl": "https://hearingreview.com/inside-hearing/people/starkey-cto-dr-achin-bhowmik-elected-fellow-of-the-national-academy-of-inventors",
+      "author": "HR Edit Staff",
+      "publishedAt": "2026-12-11T14:22:00.000Z",
+      "readTime": 1,
+      "summary": "Starkey Chief Technology Officer Dr Achin Bhowmik has been elected a Fellow of the National Academy of Inventors in recognition of his pioneering work in AI, sensory augmentation, and advanced hearing technology.",
+      "imageUrl": "https://picsum.photos/seed/724g7u/600/400",
+      "tags": [
+        "Hearing Aids",
+        "Industry News",
+        "People",
+        "Achin Bhowmik",
+        "AI",
+        "AI hearing aids"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Relevant to your core patient population and treatment pathways."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-health-matters-p8iozl",
+      "type": "article",
+      "title": "Starkey CTO Achin Bhowmik Elected Fellow of the National Academy of Inventors",
+      "source": "Hearing Health Matters",
+      "sourceUrl": "https://hearinghealthmatters.org/hearing-technologies/2026/starkey-cto-achin-bhowmik-nai/",
+      "author": "HHTM",
+      "publishedAt": "2026-12-11T03:51:35.000Z",
+      "readTime": 1,
+      "summary": "EDEN PRAIRIE, MINNESOTA — Starkey announced that Achin Bhowmik, PhD, the company’s Chief Technology Officer and Executive Vice President of Engineering, has been elected a Fellow of the National Academy of Inventors (NAI). The distinction is among the highest professional honors recognizing inventors whose patented innovations have made significant contributions to society, economic development, and technological advancement. Bhowmik’s election recognizes ...\nThe post Starkey CTO Achin Bhowmik Elected Fellow of the National Academy of Inventors appeared first on Hearing Health & Technology Matters.",
+      "imageUrl": "https://picsum.photos/seed/p8iozl/600/400",
+      "tags": [
+        "Hearing Technologies"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Tech and AI trends shaping how hearing care is delivered and sold — relevant for positioning your solution."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-tracker-h1aoze",
+      "type": "article",
+      "title": "Starkey CTO Dr. Achin Bhowmik Elected Fellow of the National Academy of Inventors",
+      "source": "Hearing Tracker",
+      "sourceUrl": "https://www.hearingtracker.com/press-releases/starkey-cto-dr-achin-bhowmik-elected-fellow-of-the-national-academy-of-inventors",
+      "author": "Staff",
+      "publishedAt": "2026-12-10T21:33:00.000Z",
+      "readTime": 1,
+      "summary": "Starkey CTO Dr. Achin Bhowmik was elected a Fellow of the National Academy of Inventors, recognizing his work in AI, hearing technology, and computer vision.",
+      "imageUrl": "https://picsum.photos/seed/h1aoze/600/400",
+      "tags": [
+        "Press Releases"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Trending topic in hearing care — stay informed on latest developments."
+      ],
+      "saved": false
+    },
+    {
       "id": "feed-audiology-online-qt8onq",
       "type": "article",
       "title": "Starkey CTO Dr. Achin Bhowmik Elected Fellow of the National Academy of Inventors, One of the Highest Honors in Innovation",
@@ -457,27 +570,6 @@
       "saved": false
     },
     {
-      "id": "feed-hearing-health-matters-qob9hs",
-      "type": "article",
-      "title": "Orka O1 Pro Hearing Aid Wins Best Technology Design at 2026 Wallpaper* China Design Awards",
-      "source": "Hearing Health Matters",
-      "sourceUrl": "https://hearinghealthmatters.org/hearing-technologies/2026/orka-china-design/",
-      "author": "HHTM",
-      "publishedAt": "2026-12-05T15:50:55.000Z",
-      "readTime": 1,
-      "summary": "SUZHOU, CHINA — Hearing technology company Orka has announced that its O1 Pro hearing aid has received the Best Technology Design award at the 2026 Wallpaper* China Design Awards. The device incorporates active noise cancellation technology developed by Bose alongside hearing aid sound processing to address common listening challenges. The awards ceremony, held on November 25 at the Suzhou Museum ...\nThe post Orka O1 Pro Hearing Aid Wins Best Technology Design at 2026 Wallpaper* China Design Awards appeared first on Hearing Health & Technology Matters.",
-      "imageUrl": "https://picsum.photos/seed/qob9hs/600/400",
-      "tags": [
-        "Hearing Technologies"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Relevant to your core patient population and treatment pathways.",
-        "Tech and AI trends shaping how hearing care is delivered and sold — relevant for positioning your solution."
-      ],
-      "saved": false
-    },
-    {
       "id": "feed-hearing-review-874vre",
       "type": "article",
       "title": "Orka O1 Pro Hearing Aid Takes Best Technology Design at 2026 Wallpaper* China Design Awards",
@@ -524,56 +616,6 @@
       "whyItMatters": [
         "Patient acquisition strategies to inform your go-to-market approach.",
         "Marketing tactics that support your sales funnel and team."
-      ],
-      "saved": false
-    },
-    {
-      "id": "feed-hearing-review-x6s0ut",
-      "type": "article",
-      "title": "Oticon Names 2026 Focus on People Award Winners",
-      "source": "The Hearing Review",
-      "sourceUrl": "https://hearingreview.com/inside-hearing/people/oticon-names-2026-focus-on-people-award-winners",
-      "author": "HR Edit Staff",
-      "publishedAt": "2026-12-03T19:20:54.000Z",
-      "readTime": 1,
-      "summary": "Oticon has announced the winners of its 2026 Focus on People Awards, honoring three individuals for their dedication to hearing loss advocacy, mentorship, and expanding care access, alongside a Special Achievement Award for Canine Companions.",
-      "imageUrl": "https://picsum.photos/seed/x6s0ut/600/400",
-      "tags": [
-        "Industry News",
-        "People",
-        "access",
-        "accessibility",
-        "advocacy",
-        "original"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Relevant to your core patient population and treatment pathways."
-      ],
-      "saved": false
-    },
-    {
-      "id": "feed-hearing-review-8dadj6",
-      "type": "article",
-      "title": "Misophonia Research Fund Announces Inaugural Consortium Awards and New Impact Awardees",
-      "source": "The Hearing Review",
-      "sourceUrl": "https://hearingreview.com/hearing-loss/hearing-disorders/misophonia-research-fund-announces-inaugural-consortium-awards-and-new-impact-awardees",
-      "author": "HR Edit Staff",
-      "publishedAt": "2026-12-03T18:59:29.000Z",
-      "readTime": 1,
-      "summary": "The Misophonia Research Fund has surpassed $22 million in total research commitments, awarding nearly $3 million in inaugural Consortium Awards to multi-site teams at two universities.",
-      "imageUrl": "https://picsum.photos/seed/8dadj6/600/400",
-      "tags": [
-        "Hearing Disorders",
-        "Research",
-        "Duke University",
-        "misophonia",
-        "original",
-        "University of Illinois at Urbana-Champaign"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Sales enablement best practices to level up your team's closing skills."
       ],
       "saved": false
     },
@@ -678,27 +720,6 @@
       "saved": false
     },
     {
-      "id": "feed-hearing-tracker-digas",
-      "type": "article",
-      "title": "Lenire Summit Sets Out Next Phase of Tinnitus Care—and Practice Growth",
-      "source": "Hearing Tracker",
-      "sourceUrl": "https://www.hearingtracker.com/news/lenire-summit-sets-out-next-phase-of-tinnitus-careand-practice-growth",
-      "author": "Karl Strom",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "readTime": 1,
-      "summary": "Neuromod’s Lenire Summit explores tinnitus treatment, clinical best practices, and new data on opportunities for audiologists to grow their practices.",
-      "imageUrl": "https://picsum.photos/seed/digas/600/400",
-      "tags": [
-        "News"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Directly relevant to brain-based tinnitus therapy approaches your patients ask about.",
-        "Practice management insights to help grow your hearing care business."
-      ],
-      "saved": false
-    },
-    {
       "id": "feed-hearing-tracker-m3he00",
       "type": "article",
       "title": "Amplifon Completes GN Hearing Acquisition, Creating Globally Integrated Hearing Aid Retailer-Manufacturer",
@@ -716,6 +737,27 @@
       "whyItMatters": [
         "Directly relevant to brain-based tinnitus therapy approaches your patients ask about.",
         "Relevant to your core patient population and treatment pathways."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-tracker-digas",
+      "type": "article",
+      "title": "Lenire Summit Sets Out Next Phase of Tinnitus Care—and Practice Growth",
+      "source": "Hearing Tracker",
+      "sourceUrl": "https://www.hearingtracker.com/news/lenire-summit-sets-out-next-phase-of-tinnitus-careand-practice-growth",
+      "author": "Karl Strom",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "readTime": 1,
+      "summary": "Neuromod’s Lenire Summit explores tinnitus treatment, clinical best practices, and new data on opportunities for audiologists to grow their practices.",
+      "imageUrl": "https://picsum.photos/seed/digas/600/400",
+      "tags": [
+        "News"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Directly relevant to brain-based tinnitus therapy approaches your patients ask about.",
+        "Practice management insights to help grow your hearing care business."
       ],
       "saved": false
     },
@@ -822,27 +864,6 @@
       "relevanceScore": 50,
       "whyItMatters": [
         "Relevant to your core patient population and treatment pathways.",
-        "Directly applicable to your sales strategy and opportunity closure process."
-      ],
-      "saved": false
-    },
-    {
-      "id": "feed-hearing-tracker-ab7m4y",
-      "type": "article",
-      "title": "WSA Posts 2% Organic Growth as U.S. Managed Care Contract Loss Clouds Outlook",
-      "source": "Hearing Tracker",
-      "sourceUrl": "https://www.hearingtracker.com/press-releases/wsa-posts-2-organic-growth-as-u-s-managed-care-contract-loss-clouds-outlook",
-      "author": "Karl Strom",
-      "publishedAt": "2026-11-20T13:00:00.000Z",
-      "readTime": 1,
-      "summary": "WS Audiology posted 2% organic revenue growth and a higher margin in 2025/26, but the loss of a major U.S. managed care contract weighs on its outlook.",
-      "imageUrl": "https://picsum.photos/seed/ab7m4y/600/400",
-      "tags": [
-        "Press Releases"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Practice management insights to help grow your hearing care business.",
         "Directly applicable to your sales strategy and opportunity closure process."
       ],
       "saved": false
@@ -1063,33 +1084,7 @@
         "Tech and AI trends shaping how hearing care is delivered and sold — relevant for positioning your solution."
       ],
       "saved": false
-    },
-    {
-      "id": "feed-phonak-blog-iwb4qj",
-      "type": "article",
-      "title": "One hearing aid or two for age-related hearing loss?",
-      "source": "Phonak Audiology Blog",
-      "sourceUrl": "https://audiologyblog.phonakpro.com/one-hearing-aid-or-two-for-age-related-hearing-loss/",
-      "author": "Sherri L. Smith, AuD, PhD",
-      "publishedAt": "2026-10-13T06:19:00.000Z",
-      "readTime": 1,
-      "summary": "One hearing aid or two is a familiar question in clinical practice. A randomized trial examined whether bilateral hearing aids provide greater benefit than a unilateral hearing aid for adults with age-related hearing loss.\nThe post One hearing aid or two for age-related hearing loss? appeared first on Phonak Audiology Blog - Phonak Pro - life is on.",
-      "imageUrl": "https://picsum.photos/seed/iwb4qj/600/400",
-      "tags": [
-        "Clinical Practice",
-        "audiology",
-        "best practice",
-        "Hearing care",
-        "hearing healthcare",
-        "hearing loss"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Relevant to your core patient population and treatment pathways.",
-        "Practice management insights to help grow your hearing care business."
-      ],
-      "saved": false
     }
   ],
-  "fetchedAt": "2026-12-10T22:18:29.615Z"
+  "fetchedAt": "2026-12-11T23:11:37.312Z"
 }
