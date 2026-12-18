@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "id": "feed-hearing-review-v7z8hq",
+      "type": "article",
+      "title": "Phonak Government Services Sponsors 322 Veterans’ Wreaths Through Wreaths Across America",
+      "source": "The Hearing Review",
+      "sourceUrl": "https://hearingreview.com/inside-hearing/industry-news/phonak-government-services-sponsors-322-veterans-wreaths-through-wreaths-across-america",
+      "author": "HR Edit Staff",
+      "publishedAt": "2026-12-17T13:12:00.000Z",
+      "readTime": 1,
+      "summary": "Phonak Government Services has sponsored 322 veterans' wreaths to honor fallen service members at five cemeteries near its Aurora, Ill., headquarters.",
+      "imageUrl": "https://picsum.photos/seed/v7z8hq/600/400",
+      "tags": [
+        "Industry News",
+        "Military & Industrial",
+        "original",
+        "Phonak",
+        "Phonak Government Services",
+        "veterans"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Trending topic in hearing care — stay informed on latest developments."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-tracker-3sn0iu",
+      "type": "article",
+      "title": "Silent Speech: What If Your Hearing Aids Could Read Lips?",
+      "source": "Hearing Tracker",
+      "sourceUrl": "https://www.hearingtracker.com/news/the-future-of-silent-speech-how-might-it-change-hearing-aids-and-smart-glasses",
+      "author": "Karl Strom",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "readTime": 1,
+      "summary": "Could a camera in your glasses help your hearing aids pick out a friend’s voice in a noisy restaurant? See what researchers have tried so far.",
+      "imageUrl": "https://picsum.photos/seed/3sn0iu/600/400",
+      "tags": [
+        "News"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Relevant to your core patient population and treatment pathways."
+      ],
+      "saved": false
+    },
+    {
       "id": "feed-hearing-review-61htto",
       "type": "article",
       "title": "Dual Sensory Impairment: Clinical Insights and Perspectives",
@@ -148,6 +193,26 @@
       "readTime": 1,
       "summary": "A new article published in Seminars in Hearing examines the growing financial burden associated with obtaining a Doctor of Audiology (AuD) degree and its potential implications for the long-term sustainability of the audiology workforce. Authored by Amyn M. Amlani, PhD, and Jaime S. Schulang, the open-access review, Economic Implications of Audiology Student Debt for Workforce Sustainability, explores how educational costs, ...\nThe post Is the Cost of Audiology Education Threatening the Profession’s Future? appeared first on Hearing Health & Technology Matters.",
       "imageUrl": "https://picsum.photos/seed/99n2n/600/400",
+      "tags": [
+        "Hearing News Watch"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Tech and AI trends shaping how hearing care is delivered and sold — relevant for positioning your solution."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-health-matters-se7j6r",
+      "type": "article",
+      "title": "Phonak Honors Fallen Veterans Through Wreaths Across America Sponsorship",
+      "source": "Hearing Health Matters",
+      "sourceUrl": "https://hearinghealthmatters.org/hearing-news-watch/2026/phonak-honors-fallen-veterans-wreaths/",
+      "author": "HHTM",
+      "publishedAt": "2026-12-16T15:52:51.000Z",
+      "readTime": 1,
+      "summary": "AURORA, ILLINOIS — Phonak Government Services is honoring fallen U.S. military service members this holiday season by sponsoring 322 veterans’ wreaths through Wreaths Across America. The contribution covers all wreaths needed at five participating cemeteries near Phonak’s U.S. office in Aurora, Illinois. On Saturday, December 19, Phonak employees, their families and community volunteers are invited to participate in National Wreaths ...\nThe post Phonak Honors Fallen Veterans Through Wreaths Across America Sponsorship appeared first on Hearing Health & Technology Matters.",
+      "imageUrl": "https://picsum.photos/seed/se7j6r/600/400",
       "tags": [
         "Hearing News Watch"
       ],
@@ -505,27 +570,6 @@
       "saved": false
     },
     {
-      "id": "feed-hearing-health-matters-semzqf",
-      "type": "article",
-      "title": "Ear device patents for October 2026",
-      "source": "Hearing Health Matters",
-      "sourceUrl": "https://hearinghealthmatters.org/hearing-economics/2026/hearing-aid-patents-october-2026/",
-      "author": "Holly Hosford-Dunn",
-      "publishedAt": "2026-12-13T22:49:49.000Z",
-      "readTime": 1,
-      "summary": "Traditionally, there has been little point in adding active noise reduction (ANR) to hearing aids, since acoustic venting and open fit pathways–used to reduce occlusion–work in the reverse direction too. Ambient noise bypasses the devices, blowing past ANR phase-cancellation waves standing in the way. It is a monumental effort, performance- and power-wise, to generate real-time anti-noise waves that counter feedback ...\nThe post Ear device patents for October 2026 appeared first on Hearing Health & Technology Matters.",
-      "imageUrl": "https://picsum.photos/seed/semzqf/600/400",
-      "tags": [
-        "Hearing Economics"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Relevant to your core patient population and treatment pathways.",
-        "Tech and AI trends shaping how hearing care is delivered and sold — relevant for positioning your solution."
-      ],
-      "saved": false
-    },
-    {
       "id": "feed-hearing-loss-org-hl6atn",
       "type": "article",
       "title": "How to Help Your Child Enjoy the Holidays with Hearing Loss",
@@ -632,31 +676,6 @@
       "relevanceScore": 50,
       "whyItMatters": [
         "Trending topic in hearing care — stay informed on latest developments."
-      ],
-      "saved": false
-    },
-    {
-      "id": "feed-hearing-review-psi11b",
-      "type": "article",
-      "title": "MAAIA Should Be Judged by Triage, Not Turf",
-      "source": "The Hearing Review",
-      "sourceUrl": "https://hearingreview.com/inside-hearing/legislation/maaia-should-be-judged-by-triage-not-turf",
-      "author": "Melanie Hamilton",
-      "publishedAt": "2026-12-09T19:18:04.000Z",
-      "readTime": 1,
-      "summary": "The Medicare Audiology Access and Improvement Act (MAAIA) is the most consequential piece of audiology legislation in a generation. It is also widely misunderstood—including within the profession. The author presents his perspective on why it's so important.",
-      "imageUrl": "https://picsum.photos/seed/psi11b/600/400",
-      "tags": [
-        "Legislation",
-        "Medicare & Insurance",
-        "Amyn Amlani",
-        "Medicare Audiology Access Improvement Act",
-        "original"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Policy changes affect patient access and your practice revenue.",
-        "Pricing and affordability strategies that affect deal velocity and close rates."
       ],
       "saved": false
     },
@@ -882,27 +901,6 @@
       "saved": false
     },
     {
-      "id": "feed-hearing-tracker-digas",
-      "type": "article",
-      "title": "Lenire Summit Sets Out Next Phase of Tinnitus Care—and Practice Growth",
-      "source": "Hearing Tracker",
-      "sourceUrl": "https://www.hearingtracker.com/news/lenire-summit-sets-out-next-phase-of-tinnitus-careand-practice-growth",
-      "author": "Karl Strom",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "readTime": 1,
-      "summary": "Neuromod’s Lenire Summit explores tinnitus treatment, clinical best practices, and new data on opportunities for audiologists to grow their practices.",
-      "imageUrl": "https://picsum.photos/seed/digas/600/400",
-      "tags": [
-        "News"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Directly relevant to brain-based tinnitus therapy approaches your patients ask about.",
-        "Practice management insights to help grow your hearing care business."
-      ],
-      "saved": false
-    },
-    {
       "id": "feed-phonak-blog-e6gy3m",
       "type": "article",
       "title": "What the audiogram doesn’t tell us",
@@ -1089,5 +1087,5 @@
       "saved": false
     }
   ],
-  "fetchedAt": "2026-12-17T12:46:14.759Z"
+  "fetchedAt": "2026-12-18T12:24:02.590Z"
 }
