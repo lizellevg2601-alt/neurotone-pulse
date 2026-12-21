@@ -209,27 +209,6 @@
       "saved": false
     },
     {
-      "id": "feed-hearing-tracker-fk8ds3",
-      "type": "article",
-      "title": "Nicolai Fischer Appointed WSA Chief Marketing Officer",
-      "source": "Hearing Tracker",
-      "sourceUrl": "https://www.hearingtracker.com/pro-news/nicolai-fischer-appointed-wsa-chief-marketing-officer",
-      "author": "Staff",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "readTime": 1,
-      "summary": "WSA appoints Nicolai Fischer as chief marketing officer effective February 1, succeeding Maarten Barmentlo after nine years in the role.",
-      "imageUrl": "https://picsum.photos/seed/fk8ds3/600/400",
-      "tags": [
-        "Pro News"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Patient acquisition strategies to inform your go-to-market approach.",
-        "Marketing tactics that support your sales funnel and team."
-      ],
-      "saved": false
-    },
-    {
       "id": "feed-hearing-tracker-iio6yo",
       "type": "article",
       "title": "Starkey and MED-EL Expand DualSync Partnership to Include Bimodal Android Users",
@@ -247,6 +226,27 @@
       "whyItMatters": [
         "Emerging tinnitus treatment modality — understand the competitive landscape.",
         "Directly applicable to your sales strategy and opportunity closure process."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-tracker-fk8ds3",
+      "type": "article",
+      "title": "Nicolai Fischer Appointed WSA Chief Marketing Officer",
+      "source": "Hearing Tracker",
+      "sourceUrl": "https://www.hearingtracker.com/pro-news/nicolai-fischer-appointed-wsa-chief-marketing-officer",
+      "author": "Staff",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "readTime": 1,
+      "summary": "WSA appoints Nicolai Fischer as chief marketing officer effective February 1, succeeding Maarten Barmentlo after nine years in the role.",
+      "imageUrl": "https://picsum.photos/seed/fk8ds3/600/400",
+      "tags": [
+        "Pro News"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Patient acquisition strategies to inform your go-to-market approach.",
+        "Marketing tactics that support your sales funnel and team."
       ],
       "saved": false
     },
@@ -1084,5 +1084,5 @@
       "saved": false
     }
   ],
-  "fetchedAt": "2026-12-20T11:54:48.317Z"
+  "fetchedAt": "2026-12-21T14:48:45.288Z"
 }
