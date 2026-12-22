@@ -1,6 +1,98 @@
 {
   "items": [
     {
+      "id": "feed-hearing-health-matters-n6tpu8",
+      "type": "article",
+      "title": "Knowles Showcases New Audio Innovations in Smart Glasses, Earbuds and Wearables Ahead of CES 2027",
+      "source": "Hearing Health Matters",
+      "sourceUrl": "https://hearinghealthmatters.org/hearing-technologies/2026/knowles-audio-ces-27/",
+      "author": "HHTM",
+      "publishedAt": "2026-12-22T03:35:27.000Z",
+      "readTime": 1,
+      "summary": "Knowles is highlighting a range of new consumer audio products ahead of CES 2027, demonstrating how miniature balanced armature (BA) drivers and microphone technologies are being incorporated into smart glasses, smart rings, wireless earbuds and in-ear monitors. Balanced armature technology, which has long been used in hearing aids, is finding increasingly diverse applications in consumer electronics. Its compact size allows ...\nThe post Knowles Showcases New Audio Innovations in Smart Glasses, Earbuds and Wearables Ahead of CES 2027 appeared first on Hearing Health & Technology Matters.",
+      "imageUrl": "https://picsum.photos/seed/n6tpu8/600/400",
+      "tags": [
+        "Hearing Technologies"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Relevant to your core patient population and treatment pathways.",
+        "Tech and AI trends shaping how hearing care is delivered and sold — relevant for positioning your solution."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-review-mnlqbc",
+      "type": "article",
+      "title": "ClearCast Introduces AI-Powered Listening Aids Designed to Isolate Human Speech",
+      "source": "The Hearing Review",
+      "sourceUrl": "https://hearingreview.com/hearing-products/amplification/assistive-devices/clearcast-introduces-ai-powered-listening-aids-designed-to-isolate-human-speech",
+      "author": "HR Edit Staff",
+      "publishedAt": "2026-12-21T19:38:13.000Z",
+      "readTime": 1,
+      "summary": "Chicago-based ClearCast has launched a line of FDA-registered, AI-powered listening aids designed to isolate human speech and suppress background noise in challenging acoustic environments. Available in behind-the-ear and neckband form factors, the devices are meant to be worn only when needed.",
+      "imageUrl": "https://picsum.photos/seed/mnlqbc/600/400",
+      "tags": [
+        "Assistive Devices",
+        "Speech in Noise",
+        "AI audio device",
+        "ALD",
+        "ClearCast Hearing",
+        "cocktail party effect"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Trending topic in hearing care — stay informed on latest developments."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-review-7dq3oq",
+      "type": "article",
+      "title": "Study Explores How Altitude and Ear Canal Temperature Influence Hearing Aid Acoustics",
+      "source": "The Hearing Review",
+      "sourceUrl": "https://hearingreview.com/inside-hearing/research/study-explores-how-altitude-and-ear-canal-temperature-influence-hearing-aid-acoustics",
+      "author": "HR Edit Staff",
+      "publishedAt": "2026-12-21T19:09:46.000Z",
+      "readTime": 1,
+      "summary": "New research presented at the 191st meeting of the Acoustical Society of America reveals that altitude and ear canal temperature gradients can significantly impact hearing aid acoustic output and perceived loudness for travelers.",
+      "imageUrl": "https://picsum.photos/seed/7dq3oq/600/400",
+      "tags": [
+        "Hearing Aids",
+        "Patient Fittings",
+        "Research",
+        "Acoustical Society of America",
+        "acoustics",
+        "hearing aid fitting"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Relevant to your core patient population and treatment pathways."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-health-matters-h0zu64",
+      "type": "article",
+      "title": "Cilcare Expands SAPHIR Study Investigating Hearing Dysfunction in Alzheimer’s and Parkinson’s Disease",
+      "source": "Hearing Health Matters",
+      "sourceUrl": "https://hearinghealthmatters.org/hearing-news-watch/2026/cilcare-saphir-alzheimers-parkinsons/",
+      "author": "HHTM",
+      "publishedAt": "2026-12-21T16:32:03.000Z",
+      "readTime": 1,
+      "summary": "MONTPELLIER, FRANCE — Cilcare, a clinical-stage biotechnology company specializing in auditory sciences, has announced the international expansion of its SAPHIR clinical study with the opening of a new clinical investigation site at the Centre Hospitalier Princesse Grace (CHPG) in Monaco. The observational study is examining the relationship between auditory dysfunction and early-stage neurodegenerative diseases, particularly Alzheimer’s disease and Parkinson’s disease, ...\nThe post Cilcare Expands SAPHIR Study Investigating Hearing Dysfunction in Alzheimer’s and Parkinson’s Disease appeared first on Hearing Health & Technology Matters.",
+      "imageUrl": "https://picsum.photos/seed/h0zu64/600/400",
+      "tags": [
+        "Hearing News Watch"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Aligns with your focus on auditory-cognitive training and speech-in-noise outcomes.",
+        "Key evidence for the hearing-dementia prevention link — a growing patient motivator."
+      ],
+      "saved": false
+    },
+    {
       "id": "feed-hearing-review-6ebjon",
       "type": "article",
       "title": "Starkey and Med-El Expand DualSync Partnership to Android Users",
@@ -230,6 +322,26 @@
       "saved": false
     },
     {
+      "id": "feed-hearing-tracker-z2uef2",
+      "type": "article",
+      "title": "Starkey Employees Donate More Than 250 Toys to Bring Holiday Cheer to Minnesota Families",
+      "source": "Hearing Tracker",
+      "sourceUrl": "https://www.hearingtracker.com/press-releases/starkey-employees-donate-more-than-250-toys-to-bring-holiday-cheer-to-minnesota-families",
+      "author": "Staff",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "readTime": 1,
+      "summary": "Starkey employees helped make the holidays brighter for Minnesota families, donating more than 250 toys in support of Spare Key’s annual Cookies with Santa event.",
+      "imageUrl": "https://picsum.photos/seed/z2uef2/600/400",
+      "tags": [
+        "Press Releases"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Trending topic in hearing care — stay informed on latest developments."
+      ],
+      "saved": false
+    },
+    {
       "id": "feed-hearing-tracker-fk8ds3",
       "type": "article",
       "title": "Nicolai Fischer Appointed WSA Chief Marketing Officer",
@@ -247,26 +359,6 @@
       "whyItMatters": [
         "Patient acquisition strategies to inform your go-to-market approach.",
         "Marketing tactics that support your sales funnel and team."
-      ],
-      "saved": false
-    },
-    {
-      "id": "feed-hearing-tracker-z2uef2",
-      "type": "article",
-      "title": "Starkey Employees Donate More Than 250 Toys to Bring Holiday Cheer to Minnesota Families",
-      "source": "Hearing Tracker",
-      "sourceUrl": "https://www.hearingtracker.com/press-releases/starkey-employees-donate-more-than-250-toys-to-bring-holiday-cheer-to-minnesota-families",
-      "author": "Staff",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "readTime": 1,
-      "summary": "Starkey employees helped make the holidays brighter for Minnesota families, donating more than 250 toys in support of Spare Key’s annual Cookies with Santa event.",
-      "imageUrl": "https://picsum.photos/seed/z2uef2/600/400",
-      "tags": [
-        "Press Releases"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Trending topic in hearing care — stay informed on latest developments."
       ],
       "saved": false
     },
@@ -598,74 +690,6 @@
       "saved": false
     },
     {
-      "id": "feed-hearing-health-matters-1rhrm5",
-      "type": "article",
-      "title": "Humana Shifts Hearing Benefits from TruHearing to NationsHearing for 2027",
-      "source": "Hearing Health Matters",
-      "sourceUrl": "https://hearinghealthmatters.org/hearing-news-watch/2026/humana-truhearing-nations-hearing-aids/",
-      "author": "HHTM",
-      "publishedAt": "2026-12-15T23:00:42.000Z",
-      "readTime": 1,
-      "summary": "Humana is ending its longstanding relationship with TruHearing, marking a significant change in the U.S. managed hearing care market. Beginning January 1, 2027, TruHearing will no longer administer hearing benefits for Humana Medicare members, with publicly available Humana plan documents identifying NationsHearing as the new hearing benefits administrator for multiple Medicare Advantage plans. The transition was communicated to hearing care ...\nThe post Humana Shifts Hearing Benefits from TruHearing to NationsHearing for 2027 appeared first on Hearing Health & Technology Matters.",
-      "imageUrl": "https://picsum.photos/seed/1rhrm5/600/400",
-      "tags": [
-        "Hearing News Watch"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Policy changes affect patient access and your practice revenue.",
-        "Tech and AI trends shaping how hearing care is delivered and sold — relevant for positioning your solution."
-      ],
-      "saved": false
-    },
-    {
-      "id": "feed-hearing-review-s91x5q",
-      "type": "article",
-      "title": "Orecchio Acquires Eargo, Lexie, Nuheara, and Nura Assets to Relaunch as Global OTC Self-Fitting Hearing Aid Platform",
-      "source": "The Hearing Review",
-      "sourceUrl": "https://hearingreview.com/hearing-products/hearing-aids/otc/orecchio-acquires-eargo-lexie-nuheara-and-nura-assets-to-relaunch-as-global-otc-self-fitting-hearing-aid-platform",
-      "author": "HR Edit Staff",
-      "publishedAt": "2026-12-15T21:09:11.000Z",
-      "readTime": 1,
-      "summary": "Australian hearing tech company Orecchio has acquired the global assets of Eargo, Lexie, Nuheara, and Nura to relaunch as a self-fitting OTC platform, restoring support for roughly 250,000 U.S. customers following a five-month service disruption.",
-      "imageUrl": "https://picsum.photos/seed/s91x5q/600/400",
-      "tags": [
-        "Industry News",
-        "Over the Counter",
-        "acquisitions",
-        "Eargo",
-        "Lexie Hearing",
-        "LXE Hearing"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Relevant to your core patient population and treatment pathways.",
-        "Directly applicable to your sales strategy and opportunity closure process."
-      ],
-      "saved": false
-    },
-    {
-      "id": "feed-hearing-health-matters-4gwwd9",
-      "type": "article",
-      "title": "Amplifon Added to Italy’s Register of Historic Brands of National Interest",
-      "source": "Hearing Health Matters",
-      "sourceUrl": "https://hearinghealthmatters.org/hearing-news-watch/2026/amplifon-italy-brand-recognition/",
-      "author": "HHTM",
-      "publishedAt": "2026-12-15T15:58:38.000Z",
-      "readTime": 1,
-      "summary": "MILAN, ITALY — Amplifon has been officially included in Italy’s Special Register of Historic Brands of National Interest, recognizing the hearing care company’s more than 75-year history and its contribution to the country’s industrial heritage. The designation, granted by the Italian Ministry of Enterprises and Made in Italy (MIMIT), acknowledges the historical significance of the Amplifon brand, its longstanding ties ...\nThe post Amplifon Added to Italy’s Register of Historic Brands of National Interest appeared first on Hearing Health & Technology Matters.",
-      "imageUrl": "https://picsum.photos/seed/4gwwd9/600/400",
-      "tags": [
-        "Hearing News Watch"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Patient acquisition strategies to inform your go-to-market approach.",
-        "Marketing tactics that support your sales funnel and team."
-      ],
-      "saved": false
-    },
-    {
       "id": "feed-phonak-blog-4j65y0",
       "type": "article",
       "title": "Beyond the hearing aid: A conversation with Dr. Louise Hickson",
@@ -688,32 +712,6 @@
       "whyItMatters": [
         "Relevant to your core patient population and treatment pathways.",
         "Practice management insights to help grow your hearing care business."
-      ],
-      "saved": false
-    },
-    {
-      "id": "feed-hearing-review-gu1gzy",
-      "type": "article",
-      "title": "AHRF Awards $587,126 for 11 Hearing and Balance Studies in 2027 Grant Cycle",
-      "source": "The Hearing Review",
-      "sourceUrl": "https://hearingreview.com/hearing-loss/tinnitus/ahrf-awards-587126-for-11-hearing-and-balance-studies-in-2027-grant-cycle",
-      "author": "HR Edit Staff",
-      "publishedAt": "2026-12-15T00:30:32.000Z",
-      "readTime": 1,
-      "summary": "The American Hearing Research Foundation has awarded $587,126 to fund 11 new studies investigating hearing loss, tinnitus, vestibular function, and fall prevention in older adults.",
-      "imageUrl": "https://picsum.photos/seed/gu1gzy/600/400",
-      "tags": [
-        "Research",
-        "Tinnitus",
-        "Vestibular Care",
-        "american hearing research foundation",
-        "antibiotics",
-        "fall risk"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Directly relevant to brain-based tinnitus therapy approaches your patients ask about.",
-        "Relevant to your core patient population and treatment pathways."
       ],
       "saved": false
     },
@@ -1084,5 +1082,5 @@
       "saved": false
     }
   ],
-  "fetchedAt": "2026-12-21T14:48:45.288Z"
+  "fetchedAt": "2026-12-22T13:48:40.482Z"
 }
