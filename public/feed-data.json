@@ -1,6 +1,102 @@
 {
   "items": [
     {
+      "id": "feed-hearing-review-e9lll7",
+      "type": "article",
+      "title": "Starkey Employees Donate More Than 250 Toys in Support of Minnesota Families",
+      "source": "The Hearing Review",
+      "sourceUrl": "https://hearingreview.com/inside-hearing/industry-news/starkey-employees-donate-more-than-250-toys-in-support-of-minnesota-families",
+      "author": "HR Edit Staff",
+      "publishedAt": "2026-12-23T01:33:20.000Z",
+      "readTime": 1,
+      "summary": "For the fourth consecutive year, Starkey employees partnered with local nonprofit Spare Key to donate more than 250 toys for families experiencing financial hardship. The contributions supported the organization's annual Cookies with Santa event in Saint Paul, Minn.",
+      "imageUrl": "https://picsum.photos/seed/e9lll7/600/400",
+      "tags": [
+        "Industry News",
+        "original",
+        "starkey",
+        "Starkey Cares"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Trending topic in hearing care — stay informed on latest developments."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-review-arvcdq",
+      "type": "article",
+      "title": "Audien Hearing Partners with USAging",
+      "source": "The Hearing Review",
+      "sourceUrl": "https://hearingreview.com/hearing-products/hearing-aids/otc/audien-hearing-partners-with-usaging",
+      "author": "HR Edit Staff",
+      "publishedAt": "2026-12-23T00:41:07.000Z",
+      "readTime": 1,
+      "summary": "Audien Hearing has partnered with USAging to expand access to affordable OTC hearing aids, education, and screening tools for underserved older adults nationwide. The collaboration leverages the local infrastructure of Area Agencies on Aging to help bridge the hearing care gap for aging populations.",
+      "imageUrl": "https://picsum.photos/seed/arvcdq/600/400",
+      "tags": [
+        "Over the Counter",
+        "accessibility and affordability",
+        "affordable hearing aids",
+        "Audien Hearing",
+        "original",
+        "USAging"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Relevant to your core patient population and treatment pathways.",
+        "Pricing and affordability strategies that affect deal velocity and close rates."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-phonak-blog-wfz278",
+      "type": "article",
+      "title": "Mild hearing loss in children: What fitting data can tell us",
+      "source": "Phonak Audiology Blog",
+      "sourceUrl": "https://audiologyblog.phonakpro.com/mild-hearing-loss-in-children-what-fitting-data-can-tell-us/",
+      "author": "Johanna Nelson",
+      "publishedAt": "2026-12-22T13:58:45.000Z",
+      "readTime": 1,
+      "summary": "Mild bilateral hearing loss can have a significant impact, even when a child appears to hear well in quiet. Findings from pediatric fitting data, considered alongside published research, highlight opportunities to review amplification decisions and ongoing care.\nThe post Mild hearing loss in children: What fitting data can tell us appeared first on Phonak Audiology Blog - Phonak Pro - life is on.",
+      "imageUrl": "https://picsum.photos/seed/wfz278/600/400",
+      "tags": [
+        "Pediatrics",
+        "Technology",
+        "audiology",
+        "best practice",
+        "Hearing care",
+        "hearing loss"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Relevant to your core patient population and treatment pathways.",
+        "Practice management insights to help grow your hearing care business."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-health-matters-9b9yiy",
+      "type": "article",
+      "title": "The Moments We Miss: Understanding the Human Impact of Hearing Loss",
+      "source": "Hearing Health Matters",
+      "sourceUrl": "https://hearinghealthmatters.org/thisweek/2026/moment-missed-human-hearing-loss/",
+      "author": "HHTM",
+      "publishedAt": "2026-12-22T04:01:52.000Z",
+      "readTime": 1,
+      "summary": "The impact of hearing loss extends far beyond the audiogram. From missed conversations with family and friends to difficulty understanding medical information, hearing loss can affect relationships, confidence, social participation and some of life’s most meaningful moments. This week, host Shari Eberts is joined by Dr. Ryan Potter, Vice President of Audiology at HearingLife, to discuss findings from the Hearing ...\nThe post The Moments We Miss: Understanding the Human Impact of Hearing Loss appeared first on Hearing Health & Technology Matters.",
+      "imageUrl": "https://picsum.photos/seed/9b9yiy/600/400",
+      "tags": [
+        "This Week in Hearing"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Relevant to your core patient population and treatment pathways.",
+        "Tech and AI trends shaping how hearing care is delivered and sold — relevant for positioning your solution."
+      ],
+      "saved": false
+    },
+    {
       "id": "feed-hearing-health-matters-n6tpu8",
       "type": "article",
       "title": "Knowles Showcases New Audio Innovations in Smart Glasses, Earbuds and Wearables Ahead of CES 2027",
@@ -89,6 +185,27 @@
       "whyItMatters": [
         "Aligns with your focus on auditory-cognitive training and speech-in-noise outcomes.",
         "Key evidence for the hearing-dementia prevention link — a growing patient motivator."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-health-matters-d5dogq",
+      "type": "article",
+      "title": "Reimagining Vertigo Diagnosis and Treatment with Smartphone Technology and AI",
+      "source": "Hearing Health Matters",
+      "sourceUrl": "https://hearinghealthmatters.org/thisweek/2026/vertigo-eval-treatment-ai-smartphone/",
+      "author": "HHTM",
+      "publishedAt": "2026-12-18T20:47:54.000Z",
+      "readTime": 1,
+      "summary": "How can smartphone technology and artificial intelligence change the way clinicians assess and manage vertigo? This week, Brian Taylor sits down with Dr. Paul Louis, an emergency medicine physician and CEO of VertigoDx, to discuss emerging approaches to vestibular assessment and the development of the SmartVertigo® system. The portable, smartphone-based platform features an FDA-cleared video-oculography device that captures eye movements ...\nThe post Reimagining Vertigo Diagnosis and Treatment with Smartphone Technology and AI appeared first on Hearing Health & Technology Matters.",
+      "imageUrl": "https://picsum.photos/seed/d5dogq/600/400",
+      "tags": [
+        "This Week in Hearing"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Practice management insights to help grow your hearing care business.",
+        "Understanding practitioner perspectives is key to your sales conversations with clinics."
       ],
       "saved": false
     },
@@ -301,27 +418,6 @@
       "saved": false
     },
     {
-      "id": "feed-hearing-tracker-iio6yo",
-      "type": "article",
-      "title": "Starkey and MED-EL Expand DualSync Partnership to Include Bimodal Android Users",
-      "source": "Hearing Tracker",
-      "sourceUrl": "https://www.hearingtracker.com/press-releases/starkey-and-med-el-expand-dualsync-partnership-to-include-bimodal-android-users",
-      "author": "Staff",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "readTime": 1,
-      "summary": "Driven by a shared commitment to advancing hearing health, global hearing technology leaders Starkey and MED-EL are expanding their technology partnership, DualSync, to include Android users.",
-      "imageUrl": "https://picsum.photos/seed/iio6yo/600/400",
-      "tags": [
-        "Press Releases"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Emerging tinnitus treatment modality — understand the competitive landscape.",
-        "Directly applicable to your sales strategy and opportunity closure process."
-      ],
-      "saved": false
-    },
-    {
       "id": "feed-hearing-tracker-z2uef2",
       "type": "article",
       "title": "Starkey Employees Donate More Than 250 Toys to Bring Holiday Cheer to Minnesota Families",
@@ -359,6 +455,27 @@
       "whyItMatters": [
         "Patient acquisition strategies to inform your go-to-market approach.",
         "Marketing tactics that support your sales funnel and team."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-tracker-iio6yo",
+      "type": "article",
+      "title": "Starkey and MED-EL Expand DualSync Partnership to Include Bimodal Android Users",
+      "source": "Hearing Tracker",
+      "sourceUrl": "https://www.hearingtracker.com/press-releases/starkey-and-med-el-expand-dualsync-partnership-to-include-bimodal-android-users",
+      "author": "Staff",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "readTime": 1,
+      "summary": "Driven by a shared commitment to advancing hearing health, global hearing technology leaders Starkey and MED-EL are expanding their technology partnership, DualSync, to include Android users.",
+      "imageUrl": "https://picsum.photos/seed/iio6yo/600/400",
+      "tags": [
+        "Press Releases"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Emerging tinnitus treatment modality — understand the competitive landscape.",
+        "Directly applicable to your sales strategy and opportunity closure process."
       ],
       "saved": false
     },
@@ -565,76 +682,6 @@
       "saved": false
     },
     {
-      "id": "feed-hearing-health-matters-se7j6r",
-      "type": "article",
-      "title": "Phonak Honors Fallen Veterans Through Wreaths Across America Sponsorship",
-      "source": "Hearing Health Matters",
-      "sourceUrl": "https://hearinghealthmatters.org/hearing-news-watch/2026/phonak-honors-fallen-veterans-wreaths/",
-      "author": "HHTM",
-      "publishedAt": "2026-12-16T15:52:51.000Z",
-      "readTime": 1,
-      "summary": "AURORA, ILLINOIS — Phonak Government Services is honoring fallen U.S. military service members this holiday season by sponsoring 322 veterans’ wreaths through Wreaths Across America. The contribution covers all wreaths needed at five participating cemeteries near Phonak’s U.S. office in Aurora, Illinois. On Saturday, December 19, Phonak employees, their families and community volunteers are invited to participate in National Wreaths ...\nThe post Phonak Honors Fallen Veterans Through Wreaths Across America Sponsorship appeared first on Hearing Health & Technology Matters.",
-      "imageUrl": "https://picsum.photos/seed/se7j6r/600/400",
-      "tags": [
-        "Hearing News Watch"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Tech and AI trends shaping how hearing care is delivered and sold — relevant for positioning your solution."
-      ],
-      "saved": false
-    },
-    {
-      "id": "feed-hearing-review-ynr5og",
-      "type": "article",
-      "title": "Cearvol to Unveil Next-Generation OTC Hearing Aids at CES 2027",
-      "source": "The Hearing Review",
-      "sourceUrl": "https://hearingreview.com/hearing-products/hearing-aids/otc/cearvol-to-unveil-next-generation-otc-hearing-aids-at-ces-2027",
-      "author": "HR Edit Staff",
-      "publishedAt": "2026-12-16T15:00:00.000Z",
-      "readTime": 1,
-      "summary": "Ahead of CES 2027, Cearvol is preparing to showcase its next-generation over-the-counter hearing aids featuring advanced adaptive speech-in-noise technology designed to tackle real-world acoustic challenges.",
-      "imageUrl": "https://picsum.photos/seed/ynr5og/600/400",
-      "tags": [
-        "Over the Counter",
-        "Speech in Noise",
-        "Cearvol",
-        "CES",
-        "CES 2027",
-        "cocktail party effect"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Relevant to your core patient population and treatment pathways.",
-        "OTC market shifts affect how patients discover and purchase hearing solutions."
-      ],
-      "saved": false
-    },
-    {
-      "id": "feed-hearing-review-822cke",
-      "type": "article",
-      "title": "HearUSA Earns Gold for Most Customer-Friendly Company of the Year at 2026 Best in Biz Awards",
-      "source": "The Hearing Review",
-      "sourceUrl": "https://hearingreview.com/inside-hearing/industry-news/hearusa-earns-gold-for-most-customer-friendly-company-of-the-year-at-2026-best-in-biz-awards",
-      "author": "HR Edit Staff",
-      "publishedAt": "2026-12-16T13:48:00.000Z",
-      "readTime": 1,
-      "summary": "HearUSA has been awarded Gold for Most Customer-Friendly Company of the Year at the 16th annual Best in Biz Awards, recognizing the retailer's commitment to accessible and personalized hearing care across its nationwide network.",
-      "imageUrl": "https://picsum.photos/seed/822cke/600/400",
-      "tags": [
-        "Dispensing Networks",
-        "Industry News",
-        "Best in Biz Awards",
-        "HearUSA",
-        "original"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Trending topic in hearing care — stay informed on latest developments."
-      ],
-      "saved": false
-    },
-    {
       "id": "feed-audiology-online-auok17",
       "type": "article",
       "title": "Oticon Medical: A Year of Meaningful Milestones",
@@ -665,27 +712,6 @@
       "relevanceScore": 50,
       "whyItMatters": [
         "Trending topic in hearing care — stay informed on latest developments."
-      ],
-      "saved": false
-    },
-    {
-      "id": "feed-hearing-health-matters-sfvqah",
-      "type": "article",
-      "title": "Eargo, Lexie, Nuheara and Nura Unite Under Orecchio in Major OTC Hearing Aid Consolidation",
-      "source": "Hearing Health Matters",
-      "sourceUrl": "https://hearinghealthmatters.org/hearing-technologies/2026/orrechio-eargo-lexie-nuheara/",
-      "author": "HHTM",
-      "publishedAt": "2026-12-16T03:08:24.000Z",
-      "readTime": 1,
-      "summary": "PERTH, AUSTRALIA — Orecchio, a privately owned Australian hearing technology company, announced on December 15 that it has acquired the global assets of Eargo, Lexie Hearing, Nuheara and Nura, bringing four established hearing technology brands together under a single organization focused on clinically validated, self-fitting over-the-counter (OTC) hearing aids. The acquisitions bring together technologies, intellectual property and established consumer brands ...\nThe post Eargo, Lexie, Nuheara and Nura Unite Under Orecchio in Major OTC Hearing Aid Consolidation appeared first on Hearing Health & Technology Matters.",
-      "imageUrl": "https://picsum.photos/seed/sfvqah/600/400",
-      "tags": [
-        "Hearing Technologies"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Directly relevant to brain-based tinnitus therapy approaches your patients ask about.",
-        "Relevant to your core patient population and treatment pathways."
       ],
       "saved": false
     },
@@ -1054,33 +1080,7 @@
         "Tech and AI trends shaping how hearing care is delivered and sold — relevant for positioning your solution."
       ],
       "saved": false
-    },
-    {
-      "id": "feed-phonak-blog-r9cyuf",
-      "type": "article",
-      "title": "Severe and profound hearing loss: Updated guidance for clinical practice",
-      "source": "Phonak Audiology Blog",
-      "sourceUrl": "https://audiologyblog.phonakpro.com/severe-and-profound-hearing-loss-updated-guidance-for-clinical-practice/",
-      "author": "Neil Hockley",
-      "publishedAt": "2026-10-27T11:08:54.000Z",
-      "readTime": 1,
-      "summary": "Updated with the latest evidence, these international guidelines bring together 17 authors from eight countries to support high-quality hearing care.\nThe post Severe and profound hearing loss: Updated guidance for clinical practice appeared first on Phonak Audiology Blog - Phonak Pro - life is on.",
-      "imageUrl": "https://picsum.photos/seed/r9cyuf/600/400",
-      "tags": [
-        "Clinical Practice",
-        "Holistic Hearing Care",
-        "audiology",
-        "best practice",
-        "Hearing care",
-        "hearing loss"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Relevant to your core patient population and treatment pathways.",
-        "Practice management insights to help grow your hearing care business."
-      ],
-      "saved": false
     }
   ],
-  "fetchedAt": "2026-12-22T13:48:40.482Z"
+  "fetchedAt": "2026-12-23T13:30:18.112Z"
 }
