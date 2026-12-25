@@ -566,27 +566,6 @@
       "saved": false
     },
     {
-      "id": "feed-hearing-tracker-iio6yo",
-      "type": "article",
-      "title": "Starkey and MED-EL Expand DualSync Partnership to Include Bimodal Android Users",
-      "source": "Hearing Tracker",
-      "sourceUrl": "https://www.hearingtracker.com/press-releases/starkey-and-med-el-expand-dualsync-partnership-to-include-bimodal-android-users",
-      "author": "Staff",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "readTime": 1,
-      "summary": "Driven by a shared commitment to advancing hearing health, global hearing technology leaders Starkey and MED-EL are expanding their technology partnership, DualSync, to include Android users.",
-      "imageUrl": "https://picsum.photos/seed/iio6yo/600/400",
-      "tags": [
-        "Press Releases"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Emerging tinnitus treatment modality — understand the competitive landscape.",
-        "Directly applicable to your sales strategy and opportunity closure process."
-      ],
-      "saved": false
-    },
-    {
       "id": "feed-hearing-tracker-z2uef2",
       "type": "article",
       "title": "Starkey Employees Donate More Than 250 Toys to Bring Holiday Cheer to Minnesota Families",
@@ -624,6 +603,27 @@
       "whyItMatters": [
         "Patient acquisition strategies to inform your go-to-market approach.",
         "Marketing tactics that support your sales funnel and team."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-tracker-iio6yo",
+      "type": "article",
+      "title": "Starkey and MED-EL Expand DualSync Partnership to Include Bimodal Android Users",
+      "source": "Hearing Tracker",
+      "sourceUrl": "https://www.hearingtracker.com/press-releases/starkey-and-med-el-expand-dualsync-partnership-to-include-bimodal-android-users",
+      "author": "Staff",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "readTime": 1,
+      "summary": "Driven by a shared commitment to advancing hearing health, global hearing technology leaders Starkey and MED-EL are expanding their technology partnership, DualSync, to include Android users.",
+      "imageUrl": "https://picsum.photos/seed/iio6yo/600/400",
+      "tags": [
+        "Press Releases"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Emerging tinnitus treatment modality — understand the competitive landscape.",
+        "Directly applicable to your sales strategy and opportunity closure process."
       ],
       "saved": false
     },
@@ -1091,5 +1091,5 @@
       "saved": false
     }
   ],
-  "fetchedAt": "2026-12-24T13:38:03.826Z"
+  "fetchedAt": "2026-12-25T13:28:51.010Z"
 }
