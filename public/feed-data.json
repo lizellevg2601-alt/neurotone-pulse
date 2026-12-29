@@ -1,6 +1,82 @@
 {
   "items": [
     {
+      "id": "feed-phonak-blog-z4ybyg",
+      "type": "article",
+      "title": "10 years of the Audiology Blog: 10 reader favorites from 2026",
+      "source": "Phonak Audiology Blog",
+      "sourceUrl": "https://audiologyblog.phonakpro.com/10-years-of-the-audiology-blog-10-reader-favorites-from-2026/",
+      "author": "Lisa Bacic",
+      "publishedAt": "2026-12-29T14:12:14.000Z",
+      "readTime": 1,
+      "summary": "From updated clinical guidance to advances in hearing technology, revisit some of the articles that captured the attention of hearing care professionals this year.\nThe post 10 years of the Audiology Blog: 10 reader favorites from 2026 appeared first on Phonak Audiology Blog - Phonak Pro - life is on.",
+      "imageUrl": "https://picsum.photos/seed/z4ybyg/600/400",
+      "tags": [
+        "Audiology News",
+        "audiology",
+        "best practice",
+        "Hearing care",
+        "hearing loss"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Relevant to your core patient population and treatment pathways.",
+        "Practice management insights to help grow your hearing care business."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-review-l6y19d",
+      "type": "article",
+      "title": "Audiometric Screening Equipment Market Projected to Reach $3.1 Billion by 2034",
+      "source": "The Hearing Review",
+      "sourceUrl": "https://hearingreview.com/hearing-products/testing-equipment/audiometric-screening-equipment-market-projected-to-reach-3-1-billion-by-2034",
+      "author": "HR Edit Staff",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "readTime": 1,
+      "summary": "A new report from The Insight Partners projects the global audiometric screening equipment market will reach $3.1 billion by 2034, driven by expanding newborn programs, portable OAE and ABR technologies, and rising demand for digital workflows.",
+      "imageUrl": "https://picsum.photos/seed/l6y19d/600/400",
+      "tags": [
+        "Surveys & Statistics",
+        "Testing Equipment",
+        "ABR testing",
+        "audiometer",
+        "newborn hearing screening NBHS",
+        "OAE"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Tech and AI trends shaping how hearing care is delivered and sold — relevant for positioning your solution."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-review-d1vdgz",
+      "type": "article",
+      "title": "InnoCaption Launches Live App Bringing Real-Time AI Captions to In-Person Conversations",
+      "source": "The Hearing Review",
+      "sourceUrl": "https://hearingreview.com/hearing-products/amplification/assistive-devices/innocaption-launches-live-app-bringing-real-time-ai-captions-to-in-person-conversations",
+      "author": "HR Edit Staff",
+      "publishedAt": "2026-12-28T19:29:18.000Z",
+      "readTime": 1,
+      "summary": "InnoCaption has expanded its accessibility ecosystem with the launch of InnoCaption Live, a free mobile app that delivers real-time AI captions for face-to-face conversations in more than 50 languages. The new tool equips deaf and hard-of-hearing patients with ambient communication support for everyday interactions, offering audiologists an additional no-cost assistive technology recommendation.",
+      "imageUrl": "https://picsum.photos/seed/d1vdgz/600/400",
+      "tags": [
+        "Amplified & Caption Phones",
+        "Apps",
+        "Assistive Devices",
+        "apps",
+        "captioning",
+        "InnoCaption"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Directly relevant to brain-based tinnitus therapy approaches your patients ask about.",
+        "Understanding practitioner perspectives is key to your sales conversations with clinics."
+      ],
+      "saved": false
+    },
+    {
       "id": "feed-hearing-health-matters-m2rld2",
       "type": "article",
       "title": "The Clinical Implications of Multi-DNN Hearing Technology for VA Audiology",
@@ -18,6 +94,23 @@
       "whyItMatters": [
         "Relevant to your core patient population and treatment pathways.",
         "Practice management insights to help grow your hearing care business."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-audiology-online-e32aah",
+      "type": "article",
+      "title": "President Trump Signs IHS Veterans’ Language into Law",
+      "source": "Audiology Online",
+      "sourceUrl": "https://www.audiologyonline.com/releases/29927-president-trump-signs-ihs-veterans",
+      "publishedAt": "2026-12-28T05:00:00.000Z",
+      "readTime": 1,
+      "summary": "The International Hearing Society (IHS) announced the enactment of H.R. 9327, as amended, the Major Richard Star Take Care of America’s Veterans Act, which includes language rooted in a proposal by IHS to integrate Hearing Aid Specialists into the Department of Veterans Affairs (VA) Community Care Program.",
+      "imageUrl": "https://picsum.photos/seed/e32aah/600/400",
+      "tags": [],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Relevant to your core patient population and treatment pathways."
       ],
       "saved": false
     },
@@ -356,31 +449,6 @@
       "saved": false
     },
     {
-      "id": "feed-hearing-review-7dq3oq",
-      "type": "article",
-      "title": "Study Explores How Altitude and Ear Canal Temperature Influence Hearing Aid Acoustics",
-      "source": "The Hearing Review",
-      "sourceUrl": "https://hearingreview.com/inside-hearing/research/study-explores-how-altitude-and-ear-canal-temperature-influence-hearing-aid-acoustics",
-      "author": "HR Edit Staff",
-      "publishedAt": "2026-12-21T19:09:46.000Z",
-      "readTime": 1,
-      "summary": "New research presented at the 191st meeting of the Acoustical Society of America reveals that altitude and ear canal temperature gradients can significantly impact hearing aid acoustic output and perceived loudness for travelers.",
-      "imageUrl": "https://picsum.photos/seed/7dq3oq/600/400",
-      "tags": [
-        "Hearing Aids",
-        "Patient Fittings",
-        "Research",
-        "Acoustical Society of America",
-        "acoustics",
-        "hearing aid fitting"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Relevant to your core patient population and treatment pathways."
-      ],
-      "saved": false
-    },
-    {
       "id": "feed-hearing-health-matters-h0zu64",
       "type": "article",
       "title": "Cilcare Expands SAPHIR Study Investigating Hearing Dysfunction in Alzheimer’s and Parkinson’s Disease",
@@ -419,32 +487,6 @@
       "whyItMatters": [
         "Practice management insights to help grow your hearing care business.",
         "Understanding practitioner perspectives is key to your sales conversations with clinics."
-      ],
-      "saved": false
-    },
-    {
-      "id": "feed-hearing-review-6ebjon",
-      "type": "article",
-      "title": "Starkey and Med-El Expand DualSync Partnership to Android Users",
-      "source": "The Hearing Review",
-      "sourceUrl": "https://hearingreview.com/hearing-products/hearing-aids/starkey-and-med-el-expand-dualsync-partnership-to-android-users",
-      "author": "HR Edit Staff",
-      "publishedAt": "2026-12-18T18:56:15.000Z",
-      "readTime": 1,
-      "summary": "Starkey and Med-El have expanded their DualSync partnership to bring synchronized bimodal wireless audio streaming to Android users. The updated platform supports multiple Starkey hearing aid and Med-El cochlear implant processor models, offering seamless connectivity for patients using both devices.",
-      "imageUrl": "https://picsum.photos/seed/6ebjon/600/400",
-      "tags": [
-        "Cochlear Implants",
-        "Hearing Aids",
-        "Industry News",
-        "Android",
-        "bimodal hearing solution",
-        "Bluetooth connectivity"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Relevant to your core patient population and treatment pathways.",
-        "Emerging tinnitus treatment modality — understand the competitive landscape."
       ],
       "saved": false
     },
@@ -566,27 +608,6 @@
       "saved": false
     },
     {
-      "id": "feed-hearing-tracker-fk8ds3",
-      "type": "article",
-      "title": "Nicolai Fischer Appointed WSA Chief Marketing Officer",
-      "source": "Hearing Tracker",
-      "sourceUrl": "https://www.hearingtracker.com/pro-news/nicolai-fischer-appointed-wsa-chief-marketing-officer",
-      "author": "Staff",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "readTime": 1,
-      "summary": "WSA appoints Nicolai Fischer as chief marketing officer effective February 1, succeeding Maarten Barmentlo after nine years in the role.",
-      "imageUrl": "https://picsum.photos/seed/fk8ds3/600/400",
-      "tags": [
-        "Pro News"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Patient acquisition strategies to inform your go-to-market approach.",
-        "Marketing tactics that support your sales funnel and team."
-      ],
-      "saved": false
-    },
-    {
       "id": "feed-hearing-tracker-iio6yo",
       "type": "article",
       "title": "Starkey and MED-EL Expand DualSync Partnership to Include Bimodal Android Users",
@@ -624,6 +645,27 @@
       "relevanceScore": 50,
       "whyItMatters": [
         "Trending topic in hearing care — stay informed on latest developments."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-tracker-fk8ds3",
+      "type": "article",
+      "title": "Nicolai Fischer Appointed WSA Chief Marketing Officer",
+      "source": "Hearing Tracker",
+      "sourceUrl": "https://www.hearingtracker.com/pro-news/nicolai-fischer-appointed-wsa-chief-marketing-officer",
+      "author": "Staff",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "readTime": 1,
+      "summary": "WSA appoints Nicolai Fischer as chief marketing officer effective February 1, succeeding Maarten Barmentlo after nine years in the role.",
+      "imageUrl": "https://picsum.photos/seed/fk8ds3/600/400",
+      "tags": [
+        "Pro News"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Patient acquisition strategies to inform your go-to-market approach.",
+        "Marketing tactics that support your sales funnel and team."
       ],
       "saved": false
     },
@@ -924,23 +966,6 @@
       "saved": false
     },
     {
-      "id": "feed-audiology-online-omuoff",
-      "type": "article",
-      "title": "American Academy of Audiology Opens Registration for AAA Annual Convention 2027",
-      "source": "Audiology Online",
-      "sourceUrl": "https://www.audiologyonline.com/releases/29902-american-academy-audiology-opens-registration",
-      "publishedAt": "2026-12-03T05:00:00.000Z",
-      "readTime": 1,
-      "summary": "Registration is now open for the American Academy of Audiology’s annual convention, taking place in St. Louis April 7-10, 2027",
-      "imageUrl": "https://picsum.photos/seed/omuoff/600/400",
-      "tags": [],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Trending topic in hearing care — stay informed on latest developments."
-      ],
-      "saved": false
-    },
-    {
       "id": "feed-phonak-blog-5qmiof",
       "type": "article",
       "title": "Hearing care and the brain: Early signs from a simple blood test",
@@ -1063,33 +1088,7 @@
         "Practice management insights to help grow your hearing care business."
       ],
       "saved": false
-    },
-    {
-      "id": "feed-phonak-blog-gw3kxs",
-      "type": "article",
-      "title": "AutoSense OS AI 8.0: How AI supports a more natural listening experience",
-      "source": "Phonak Audiology Blog",
-      "sourceUrl": "https://audiologyblog.phonakpro.com/autosense-os-ai-8-0-how-ai-supports-a-more-natural-listening-experience/",
-      "author": "Michael Preuss",
-      "publishedAt": "2026-11-03T08:08:45.000Z",
-      "readTime": 1,
-      "summary": "AutoSense OS AI 8.0 refines how Phonak’s automatic operating system responds to fluctuating background noise, helping maintain speech support while the conversation continues.\nThe post AutoSense OS AI 8.0: How AI supports a more natural listening experience appeared first on Phonak Audiology Blog - Phonak Pro - life is on.",
-      "imageUrl": "https://picsum.photos/seed/gw3kxs/600/400",
-      "tags": [
-        "Technology",
-        "audiology",
-        "EON",
-        "Hearing care",
-        "hearing healthcare",
-        "hearing loss"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Relevant to your core patient population and treatment pathways.",
-        "Tech and AI trends shaping how hearing care is delivered and sold — relevant for positioning your solution."
-      ],
-      "saved": false
     }
   ],
-  "fetchedAt": "2026-12-28T16:05:49.950Z"
+  "fetchedAt": "2026-12-29T14:51:11.648Z"
 }
