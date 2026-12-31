@@ -1,6 +1,52 @@
 {
   "items": [
     {
+      "id": "feed-hearing-health-matters-oskyf4",
+      "type": "article",
+      "title": "Tinnitus and “Checking Behaviors”: The Hidden Cost of Tinnitus Journaling",
+      "source": "Hearing Health Matters",
+      "sourceUrl": "https://hearinghealthmatters.org/tinnitus-education-corner/2026/tinnitus-journaling-behaviors/",
+      "author": "HHTM",
+      "publishedAt": "2026-12-31T00:51:06.000Z",
+      "readTime": 1,
+      "summary": "by Dr. Jennifer J. Gans When tinnitus appears, many people instinctively try to understand it. They track it. Measure it. Monitor changes. Write it down. This urge is understandable—and well-intended—but for most people with bothersome tinnitus, checking behaviors are one of the biggest obstacles to recovery. One of the most common examples is the tinnitus journal. While self-monitoring can be ...\nThe post Tinnitus and “Checking Behaviors”: The Hidden Cost of Tinnitus Journaling appeared first on Hearing Health & Technology Matters.",
+      "imageUrl": "https://picsum.photos/seed/oskyf4/600/400",
+      "tags": [
+        "Tinnitus Education Corner with Dr. Jennifer Gans"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Directly relevant to brain-based tinnitus therapy approaches your patients ask about.",
+        "Tech and AI trends shaping how hearing care is delivered and sold — relevant for positioning your solution."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-review-rt5l61",
+      "type": "article",
+      "title": "UConn Researchers Patent AI-Driven Hearing Protector That Preserves Speech and Warning Sounds",
+      "source": "The Hearing Review",
+      "sourceUrl": "https://hearingreview.com/hearing-loss/hearing-loss-prevention/industrial-military/uconn-researchers-patent-ai-driven-hearing-protector-that-preserves-speech-and-warning-sounds",
+      "author": "HR Edit Staff",
+      "publishedAt": "2026-12-30T14:26:00.000Z",
+      "readTime": 1,
+      "summary": "Researchers at the University of Connecticut have patented a machine learning-based algorithm for hearing protectors that filters hazardous workplace noise while preserving speech and critical warning signals. Designed for extreme acoustic environments like mining and manufacturing, the technology aims to improve both worker safety and communication.",
+      "imageUrl": "https://picsum.photos/seed/rt5l61/600/400",
+      "tags": [
+        "Military & Industrial",
+        "Research",
+        "AI",
+        "industrial hearing protection",
+        "original",
+        "University of Connecticut"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Trending topic in hearing care — stay informed on latest developments."
+      ],
+      "saved": false
+    },
+    {
       "id": "feed-hearing-health-matters-sdoe9i",
       "type": "article",
       "title": "The Top 10 Hearing Technology Headlines of 2026",
@@ -60,6 +106,27 @@
       "whyItMatters": [
         "Aligns with your focus on auditory-cognitive training and speech-in-noise outcomes.",
         "Relevant to your core patient population and treatment pathways."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-health-matters-qchi71",
+      "type": "article",
+      "title": "Improving Hearing Aid Adoption Through Collaborative Approaches to Care",
+      "source": "Hearing Health Matters",
+      "sourceUrl": "https://hearinghealthmatters.org/thisweek/2026/improving-hearing-aid-adoption/",
+      "author": "HHTM",
+      "publishedAt": "2026-12-30T12:45:45.000Z",
+      "readTime": 1,
+      "summary": "Despite significant advances in hearing aid technology, adoption rates remain stubbornly low. What can hearing care professionals do differently to help more patients move from recognizing hearing difficulties to taking action? Brian Taylor is joined by MJ DeSousa, audiologist and Director of Patient Experience at Beltone, to explore how motivational interviewing and collaborative approaches to care can help patients overcome ...\nThe post Improving Hearing Aid Adoption Through Collaborative Approaches to Care appeared first on Hearing Health & Technology Matters.",
+      "imageUrl": "https://picsum.photos/seed/qchi71/600/400",
+      "tags": [
+        "This Week in Hearing"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Relevant to your core patient population and treatment pathways.",
+        "Understanding practitioner perspectives is key to your sales conversations with clinics."
       ],
       "saved": false
     },
@@ -259,48 +326,6 @@
       "relevanceScore": 50,
       "whyItMatters": [
         "Relevant to your core patient population and treatment pathways."
-      ],
-      "saved": false
-    },
-    {
-      "id": "feed-hearing-health-matters-s0t17u",
-      "type": "article",
-      "title": "New Book: Audiology Ethics – A Practical Guide for Analysis, Strategy, and Change",
-      "source": "Hearing Health Matters",
-      "sourceUrl": "https://hearinghealthmatters.org/hearing-news-watch/2026/aud-ethics-book/",
-      "author": "HHTM",
-      "publishedAt": "2026-12-27T16:48:47.000Z",
-      "readTime": 1,
-      "summary": "Plural Publishing has announced the release of Audiology Ethics: A Practical Guide for Analysis, Strategy, and Change, a new book by audiologist and ethics educator Michael D. Page, AuD, that examines the ethical challenges facing audiologists in contemporary healthcare settings. Designed for practicing audiologists, Doctor of Audiology (AuD) students and educators, the book takes a workbook-style approach to ethical decision-making, ...\nThe post New Book: Audiology Ethics – A Practical Guide for Analysis, Strategy, and Change appeared first on Hearing Health & Technology Matters.",
-      "imageUrl": "https://picsum.photos/seed/s0t17u/600/400",
-      "tags": [
-        "Hearing News Watch"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Understanding practitioner perspectives is key to your sales conversations with clinics.",
-        "Tech and AI trends shaping how hearing care is delivered and sold — relevant for positioning your solution."
-      ],
-      "saved": false
-    },
-    {
-      "id": "feed-hearing-health-matters-kmkhkz",
-      "type": "article",
-      "title": "Reimagining Aural Rehabilitation: Bringing Auditory Training Into Modern Hearing Care",
-      "source": "Hearing Health Matters",
-      "sourceUrl": "https://hearinghealthmatters.org/thisweek/2026/neurotone-aural-rehab-modern/",
-      "author": "HHTM",
-      "publishedAt": "2026-12-24T04:24:13.000Z",
-      "readTime": 1,
-      "summary": "Hearing aids provide access to sound, but successful communication also depends on the brain’s ability to process, interpret and make sense of that sound. This week, host Bob Traynor is joined by Dr. Miles Aron, co-founder and COO of Neurotone AI, to discuss how advances in artificial intelligence and digital technology are reshaping aural rehabilitation and its role in modern ...\nThe post Reimagining Aural Rehabilitation: Bringing Auditory Training Into Modern Hearing Care appeared first on Hearing Health & Technology Matters.",
-      "imageUrl": "https://picsum.photos/seed/kmkhkz/600/400",
-      "tags": [
-        "This Week in Hearing"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Directly relevant to brain-based tinnitus therapy approaches your patients ask about.",
-        "Aligns with your focus on auditory-cognitive training and speech-in-noise outcomes."
       ],
       "saved": false
     },
@@ -525,31 +550,6 @@
       "saved": false
     },
     {
-      "id": "feed-hearing-review-mnlqbc",
-      "type": "article",
-      "title": "ClearCast Introduces AI-Powered Listening Aids Designed to Isolate Human Speech",
-      "source": "The Hearing Review",
-      "sourceUrl": "https://hearingreview.com/hearing-products/amplification/assistive-devices/clearcast-introduces-ai-powered-listening-aids-designed-to-isolate-human-speech",
-      "author": "HR Edit Staff",
-      "publishedAt": "2026-12-21T19:38:13.000Z",
-      "readTime": 1,
-      "summary": "Chicago-based ClearCast has launched a line of FDA-registered, AI-powered listening aids designed to isolate human speech and suppress background noise in challenging acoustic environments. Available in behind-the-ear and neckband form factors, the devices are meant to be worn only when needed.",
-      "imageUrl": "https://picsum.photos/seed/mnlqbc/600/400",
-      "tags": [
-        "Assistive Devices",
-        "Speech in Noise",
-        "AI audio device",
-        "ALD",
-        "ClearCast Hearing",
-        "cocktail party effect"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Trending topic in hearing care — stay informed on latest developments."
-      ],
-      "saved": false
-    },
-    {
       "id": "feed-hearing-tracker-u5g9q9",
       "type": "article",
       "title": "Flysound Introduces PureHear 2 OTC Hearing Aid",
@@ -605,26 +605,6 @@
       "saved": false
     },
     {
-      "id": "feed-hearing-tracker-z2uef2",
-      "type": "article",
-      "title": "Starkey Employees Donate More Than 250 Toys to Bring Holiday Cheer to Minnesota Families",
-      "source": "Hearing Tracker",
-      "sourceUrl": "https://www.hearingtracker.com/press-releases/starkey-employees-donate-more-than-250-toys-to-bring-holiday-cheer-to-minnesota-families",
-      "author": "Staff",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "readTime": 1,
-      "summary": "Starkey employees helped make the holidays brighter for Minnesota families, donating more than 250 toys in support of Spare Key’s annual Cookies with Santa event.",
-      "imageUrl": "https://picsum.photos/seed/z2uef2/600/400",
-      "tags": [
-        "Press Releases"
-      ],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Trending topic in hearing care — stay informed on latest developments."
-      ],
-      "saved": false
-    },
-    {
       "id": "feed-hearing-tracker-fk8ds3",
       "type": "article",
       "title": "Nicolai Fischer Appointed WSA Chief Marketing Officer",
@@ -663,6 +643,26 @@
       "whyItMatters": [
         "Emerging tinnitus treatment modality — understand the competitive landscape.",
         "Directly applicable to your sales strategy and opportunity closure process."
+      ],
+      "saved": false
+    },
+    {
+      "id": "feed-hearing-tracker-z2uef2",
+      "type": "article",
+      "title": "Starkey Employees Donate More Than 250 Toys to Bring Holiday Cheer to Minnesota Families",
+      "source": "Hearing Tracker",
+      "sourceUrl": "https://www.hearingtracker.com/press-releases/starkey-employees-donate-more-than-250-toys-to-bring-holiday-cheer-to-minnesota-families",
+      "author": "Staff",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "readTime": 1,
+      "summary": "Starkey employees helped make the holidays brighter for Minnesota families, donating more than 250 toys in support of Spare Key’s annual Cookies with Santa event.",
+      "imageUrl": "https://picsum.photos/seed/z2uef2/600/400",
+      "tags": [
+        "Press Releases"
+      ],
+      "relevanceScore": 50,
+      "whyItMatters": [
+        "Trending topic in hearing care — stay informed on latest developments."
       ],
       "saved": false
     },
@@ -1087,5 +1087,5 @@
       "saved": false
     }
   ],
-  "fetchedAt": "2026-12-30T13:58:27.773Z"
+  "fetchedAt": "2026-12-31T14:14:01.038Z"
 }
