@@ -605,23 +605,22 @@
       "saved": false
     },
     {
-      "id": "feed-hearing-tracker-fk8ds3",
+      "id": "feed-hearing-tracker-z2uef2",
       "type": "article",
-      "title": "Nicolai Fischer Appointed WSA Chief Marketing Officer",
+      "title": "Starkey Employees Donate More Than 250 Toys to Bring Holiday Cheer to Minnesota Families",
       "source": "Hearing Tracker",
-      "sourceUrl": "https://www.hearingtracker.com/pro-news/nicolai-fischer-appointed-wsa-chief-marketing-officer",
+      "sourceUrl": "https://www.hearingtracker.com/press-releases/starkey-employees-donate-more-than-250-toys-to-bring-holiday-cheer-to-minnesota-families",
       "author": "Staff",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "readTime": 1,
-      "summary": "WSA appoints Nicolai Fischer as chief marketing officer effective February 1, succeeding Maarten Barmentlo after nine years in the role.",
-      "imageUrl": "https://picsum.photos/seed/fk8ds3/600/400",
+      "summary": "Starkey employees helped make the holidays brighter for Minnesota families, donating more than 250 toys in support of Spare Key’s annual Cookies with Santa event.",
+      "imageUrl": "https://picsum.photos/seed/z2uef2/600/400",
       "tags": [
-        "Pro News"
+        "Press Releases"
       ],
       "relevanceScore": 50,
       "whyItMatters": [
-        "Patient acquisition strategies to inform your go-to-market approach.",
-        "Marketing tactics that support your sales funnel and team."
+        "Trending topic in hearing care — stay informed on latest developments."
       ],
       "saved": false
     },
@@ -647,22 +646,23 @@
       "saved": false
     },
     {
-      "id": "feed-hearing-tracker-z2uef2",
+      "id": "feed-hearing-tracker-fk8ds3",
       "type": "article",
-      "title": "Starkey Employees Donate More Than 250 Toys to Bring Holiday Cheer to Minnesota Families",
+      "title": "Nicolai Fischer Appointed WSA Chief Marketing Officer",
       "source": "Hearing Tracker",
-      "sourceUrl": "https://www.hearingtracker.com/press-releases/starkey-employees-donate-more-than-250-toys-to-bring-holiday-cheer-to-minnesota-families",
+      "sourceUrl": "https://www.hearingtracker.com/pro-news/nicolai-fischer-appointed-wsa-chief-marketing-officer",
       "author": "Staff",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "readTime": 1,
-      "summary": "Starkey employees helped make the holidays brighter for Minnesota families, donating more than 250 toys in support of Spare Key’s annual Cookies with Santa event.",
-      "imageUrl": "https://picsum.photos/seed/z2uef2/600/400",
+      "summary": "WSA appoints Nicolai Fischer as chief marketing officer effective February 1, succeeding Maarten Barmentlo after nine years in the role.",
+      "imageUrl": "https://picsum.photos/seed/fk8ds3/600/400",
       "tags": [
-        "Press Releases"
+        "Pro News"
       ],
       "relevanceScore": 50,
       "whyItMatters": [
-        "Trending topic in hearing care — stay informed on latest developments."
+        "Patient acquisition strategies to inform your go-to-market approach.",
+        "Marketing tactics that support your sales funnel and team."
       ],
       "saved": false
     },
@@ -1087,5 +1087,5 @@
       "saved": false
     }
   ],
-  "fetchedAt": "2027-01-01T14:48:05.851Z"
+  "fetchedAt": "2027-01-02T13:25:09.551Z"
 }
